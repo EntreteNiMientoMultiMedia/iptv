@@ -172,60 +172,66 @@ http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="✔️Л1Макс✅"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (720x576)
-https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7254134643&_cdn_token=6e5c1bca5644829c6b6cfeaa03b32a193e752974
-#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1_MAX.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1_MAX.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1280x720)
 https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=6997491619&_cdn_token=1d8f9bedcba34899cc2c54c67e74d9cb2714b3a6
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/176738742342/83d49ffca6d7_480_270.jpg" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (640x360)
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1_MAX.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (720x576)
+https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=6997491619&_cdn_token=1d8f9bedcba34899cc2c54c67e74d9cb2714b3a6
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_480_270.png" group-title="⚽ Futbola 🏆",BiColor+ Premium 🇵🇪 (1920x1080)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_1080p/playlist.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/08/00/1796664546173/6d5573cceb77_480_270.png" group-title="⚽ Futbola 🏆",BiColor+ Premium 🇵🇪 (1280x720)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️Л1Макс✅"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪
+https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7254134643&_cdn_token=6e5c1bca5644829c6b6cfeaa03b32a193e752974
+#EXTINF:    Iskhodnyy="✔️Л1Макс✅"              tvg-logo="https://yt3.googleusercontent.com/cp7qNLBYvbhQH4uvyDiGo-yRUKP2TpMxKxTlfJGXiNj9mF_33xi0tz8rkyX8FtAAGVJNXfBK5vY=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪
+https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7254134643&_cdn_token=6e5c1bca5644829c6b6cfeaa03b32a193e752974
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_480_270.png" group-title="⚽ Futbola 🏆",BiColor+ Premium 2 🇵🇪 (1920x1080)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/bitel/bicolorpremium2_1080p/playlist.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/08/00/1796664500482/08d9bdf59241_480_270.png" group-title="⚽ Futbola 🏆",BiColor+ Premium 2 🇵🇪 (1280x720)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/bitel/bicolorpremium2_720p/playlist.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_480_270.png" group-title="⚽ Futbola 🏆",BiColor+ Premium 2 🇵🇪 (854x480)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/bitel/bicolorpremium2_480p/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/176738742342/83d49ffca6d7_480_270.jpg" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1920x1080)
 https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7262786435&_cdn_token=3e004b472be21dc9847868d1d32f3f61c4aa2d69
-#EXTINF:    Iskhodnyy="❓Л1Макс❔"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (1920x1080)
-http://181.224.255.210:8001/play/a0sf/index.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/08/01/1796668836507/f389811895cd_480_270.png" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1280x720)
+https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7262786435&_cdn_token=3e004b472be21dc9847868d1d32f3f61c4aa2d69
 
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/12/21/1778595077993/fab7d5b9650a_480_270.png" group-title="⚽ Futbol 🏆",BiColor 🇵🇪 (1920x1080)
-https://live-evg10.tv360.bitel.com.pe/bitel/bicolorSRT/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",L1 🇵🇪 (1280x720)
-https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/liga_1/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dliga_1_stream_wv&_cdn_session=6213614214&_cdn_token=05e098253546477c4665ea2aa03540127263052d
-
-#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSUPERTV.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",Super 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSUPERTV.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Super 🇵🇪 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/SUPERTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DSUPERTV_stream_04&_cdn_session=4065337915&_cdn_token=8d5d0df84d06e57c2436fed33b8692a5d4857438
 
-#EXTINF:    Iskhodnyy="✔️Овация✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m44HDHMq4IKWUbl7K13wFEWMSJQjFscQW-WhqzFFe6x-o=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1920x1080)
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 🇵🇪 (1280x720)
+https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/liga_1/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dliga_1_stream_wv&_cdn_session=6213614214&_cdn_token=05e098253546477c4665ea2aa03540127263052d
+
+#EXTINF:    Iskhodnyy="✔️Овация✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m44HDHMq4IKWUbl7K13wFEWMSJQjFscQW-WhqzFFe6x-o=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1920x1080)
 https://5949aa132c8fb.streamlock.net:1963/iptvovacion2/liveovacion2tv/chunklist_w1871703642.m3u8
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643343898/664be611a4f0_480_270.png" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1920x1080)
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643343898/664be611a4f0_480_270.png" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1920x1080)
 https://live-evg7.tv360.bitel.com.pe/bitel/ovaciontv_ori/playlist.m3u8
-#EXTINF:    Iskhodnyy="🔱EC📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="🔱EC📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1280x720)
 https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/OVACION/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DOVACION_stream_kr&_cdn_session=6210396790&_cdn_token=94f1a38ac37d2dfa9e52faab69de631a1ebc1a63
-#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1280x720)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/OVACION/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DOVACION_stream_zr&_cdn_session=4065377827&_cdn_token=3adc4a03c4c8aa633e8e0f99a97eeae2ff02615c
 
-#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="⚽ Futbol 🏆",ESPN Premium 🇦🇷 (1920x1080)
-http://181.224.255.210:8001/play/a0pt/index.m3u8
-#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="⚽ Futbol 🏆",ESPN Premium 🇦🇷 (1280x720)
-http://190.217.66.92:8000/play/a0pj/index.m3u8
-
-#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Turner Deportes 🇦🇷 (1920x1080)
+#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Turner Deportes 🇦🇷 (1920x1080)
 http://205.235.6.29:8000/play/a104/index.m3u8
-#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Turner Deportes 🇦🇷 (1920x1080)
-http://186.148.163.17:8000/play/a0az/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓ОКПФ❔"                  tvg-logo="https://play-lh.googleusercontent.com/u7zkNdjdjnH8EMzD1ajGuzFsEljE80C_jcwZFJ7Dv1-nsf9YttLdaQO7_VK4ns76mQp4KTXHqwL2mq5SSgeIaw=w240-h480-rw" group-title="⚽ Futbol 🏆",El canal del FutBol 🇪🇨 (720x480)
-http://181.119.185.32:8000/play/a002/index.m3u8
-
-#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbol 🏆",Win+ Futbol 🇨🇴 (1280x960)
-http://190.217.66.92:8000/play/a0qs/index.m3u8
-#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbol 🏆",Win+ Futbol 🇨🇴 (720x576)
+#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbola 🏆",Win+ Futbol 🇨🇴 (1920x1080)
 http://186.148.184.22:8000/play/a0ih/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓Барселона❔"                tvg-logo="https://yt3.googleusercontent.com/Ia0SxyBlKMsA1Ly3YIhkxFJDgmV1H8OagZN99pXplP_srx3Fw-ykVO-WyUp_xGlcSw2ilc0_=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Barcelona 🇪🇸 (1920x1080)
-https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
+#EXTINF:    Iskhodnyy="❓ОКПФ❔"                  tvg-logo="https://play-lh.googleusercontent.com/u7zkNdjdjnH8EMzD1ajGuzFsEljE80C_jcwZFJ7Dv1-nsf9YttLdaQO7_VK4ns76mQp4KTXHqwL2mq5SSgeIaw=w240-h480-rw" group-title="⚽ Futbola 🏆",El canal del FutBol 🇪🇨 (720x480)
+http://181.119.185.32:8000/play/a002/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓НМ❔"                tvg-logo="https://play-lh.googleusercontent.com/YHmx_8EDKN2cTA1RHnYCoY5pirfxZ3x8gErczCEuBXqnbYDn9TB0z8wbpXNJrSLhl048yUom5xOHBoSQOhLm=w240-h480-rw" group-title="⚽ Futbol 🏆",Real Madrid 🇪🇸 (1280x720)
+#EXTINF:    Iskhodnyy="✔️НМ✅"                tvg-logo="https://play-lh.googleusercontent.com/YHmx_8EDKN2cTA1RHnYCoY5pirfxZ3x8gErczCEuBXqnbYDn9TB0z8wbpXNJrSLhl048yUom5xOHBoSQOhLm=w240-h480-rw" group-title="⚽ Futbola 🏆",Real Madrid 🇪🇸 (1280x720)
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
-#EXTINF:    Iskhodnyy="❓ФMФA❔"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Барселона✅"                tvg-logo="https://yt3.googleusercontent.com/Ia0SxyBlKMsA1Ly3YIhkxFJDgmV1H8OagZN99pXplP_srx3Fw-ykVO-WyUp_xGlcSw2ilc0_=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Barcelona 🇪🇸 (1920x1080)
+https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️ФMФA✅"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:    Iskhodnyy="❓ФMФA❔"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
+#EXTINF:    Iskhodnyy="✔️ФMФA✅"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
 https://87bb29fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZXNfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
